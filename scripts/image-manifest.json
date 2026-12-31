@@ -1,0 +1,319 @@
+{
+  "generatedAt": "2026-12-29T11:44:32.888Z",
+  "results": [
+    {
+      "out": "hero/financial-advisory.webp",
+      "origKB": "273.4",
+      "optKB": "68.4",
+      "dims": "1920x1080",
+      "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=85"
+    },
+    {
+      "out": "hero/corporate-consultation.webp",
+      "origKB": "242.6",
+      "optKB": "65.7",
+      "dims": "1920x1080",
+      "url": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1920&q=85"
+    },
+    {
+      "out": "hero/business-growth.webp",
+      "origKB": "515.0",
+      "optKB": "230.0",
+      "dims": "1920x1080",
+      "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=85"
+    },
+    {
+      "out": "home/about-firm.webp",
+      "origKB": "122.1",
+      "optKB": "37.8",
+      "dims": "1000x800",
+      "url": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "home/why-choose-us.webp",
+      "origKB": "154.4",
+      "optKB": "59.6",
+      "dims": "1000x800",
+      "url": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "home/advisory-process.webp",
+      "origKB": "152.8",
+      "optKB": "48.8",
+      "dims": "1000x800",
+      "url": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "home/financial-tools.webp",
+      "origKB": "116.4",
+      "optKB": "46.7",
+      "dims": "1000x800",
+      "url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "home/consultation.webp",
+      "origKB": "283.4",
+      "optKB": "59.6",
+      "dims": "1600x600",
+      "url": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "home/faq-support.webp",
+      "origKB": "311.1",
+      "optKB": "52.5",
+      "dims": "900x720",
+      "url": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "out": "services/audit-assurance/banner.webp",
+      "origKB": "199.8",
+      "optKB": "34.9",
+      "dims": "1600x900",
+      "url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "services/audit-assurance/card.webp",
+      "origKB": "75.2",
+      "optKB": "12.7",
+      "dims": "800x450",
+      "url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "out": "services/audit-assurance/overview.webp",
+      "origKB": "104.4",
+      "optKB": "26.9",
+      "dims": "1000x750",
+      "url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "services/taxation-advisory/banner.webp",
+      "origKB": "182.3",
+      "optKB": "39.0",
+      "dims": "1600x900",
+      "url": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "services/taxation-advisory/card.webp",
+      "origKB": "77.0",
+      "optKB": "15.1",
+      "dims": "800x450",
+      "url": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "out": "services/taxation-advisory/overview.webp",
+      "origKB": "150.0",
+      "optKB": "40.1",
+      "dims": "1000x750",
+      "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "services/financial-advisory/banner.webp",
+      "origKB": "205.6",
+      "optKB": "47.1",
+      "dims": "1600x900",
+      "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "services/financial-advisory/card.webp",
+      "origKB": "100.3",
+      "optKB": "20.3",
+      "dims": "800x450",
+      "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "out": "services/financial-advisory/overview.webp",
+      "origKB": "132.5",
+      "optKB": "42.7",
+      "dims": "1000x750",
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "services/virtual-cfo/banner.webp",
+      "origKB": "285.3",
+      "optKB": "104.7",
+      "dims": "1600x900",
+      "url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "services/virtual-cfo/card.webp",
+      "origKB": "138.8",
+      "optKB": "40.7",
+      "dims": "800x450",
+      "url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "out": "services/virtual-cfo/overview.webp",
+      "origKB": "248.0",
+      "optKB": "103.8",
+      "dims": "1000x750",
+      "url": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "services/msme-funding/banner.webp",
+      "origKB": "337.5",
+      "optKB": "146.5",
+      "dims": "1600x900",
+      "url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "services/msme-funding/card.webp",
+      "origKB": "161.9",
+      "optKB": "57.0",
+      "dims": "800x450",
+      "url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "out": "services/msme-funding/overview.webp",
+      "origKB": "137.4",
+      "optKB": "42.2",
+      "dims": "1000x750",
+      "url": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "services/startup-advisory/banner.webp",
+      "origKB": "330.9",
+      "optKB": "129.7",
+      "dims": "1600x900",
+      "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "services/startup-advisory/card.webp",
+      "origKB": "151.6",
+      "optKB": "47.7",
+      "dims": "800x450",
+      "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "out": "services/startup-advisory/overview.webp",
+      "origKB": "162.8",
+      "optKB": "53.9",
+      "dims": "1000x750",
+      "url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"
+    },
+    {
+      "out": "industries/manufacturing.webp",
+      "origKB": "154.0",
+      "optKB": "32.8",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/information-technology.webp",
+      "origKB": "86.1",
+      "optKB": "37.1",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/ecommerce.webp",
+      "origKB": "63.5",
+      "optKB": "17.6",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/healthcare.webp",
+      "origKB": "58.0",
+      "optKB": "16.9",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/real-estate.webp",
+      "origKB": "53.0",
+      "optKB": "13.3",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/logistics.webp",
+      "origKB": "160.7",
+      "optKB": "76.2",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/hospitality.webp",
+      "origKB": "111.6",
+      "optKB": "51.2",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/startups.webp",
+      "origKB": "82.8",
+      "optKB": "29.6",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/msmes.webp",
+      "origKB": "95.7",
+      "optKB": "36.2",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/ngos-trusts.webp",
+      "origKB": "63.4",
+      "optKB": "23.0",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "industries/financial-services.webp",
+      "origKB": "104.2",
+      "optKB": "44.9",
+      "dims": "640x480",
+      "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "out": "about/office-hero.webp",
+      "origKB": "266.6",
+      "optKB": "97.9",
+      "dims": "1600x900",
+      "url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "articles/editorial-hero.webp",
+      "origKB": "161.7",
+      "optKB": "38.0",
+      "dims": "1600x720",
+      "url": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "contact/consultation-hero.webp",
+      "origKB": "575.9",
+      "optKB": "148.5",
+      "dims": "1600x720",
+      "url": "https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "calculator/gst-hero.webp",
+      "origKB": "242.0",
+      "optKB": "66.8",
+      "dims": "1600x720",
+      "url": "https://images.unsplash.com/photo-1554224155-1696413565d3?auto=format&fit=crop&w=1600&q=85"
+    },
+    {
+      "out": "fallback/article-default.webp",
+      "origKB": "99.6",
+      "optKB": "22.5",
+      "dims": "800x450",
+      "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "out": "about/auth-panel.webp",
+      "origKB": "154.1",
+      "optKB": "39.0",
+      "dims": "1000x1200",
+      "url": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+    }
+  ],
+  "failures": [
+    {
+      "out": "industries/education.webp",
+      "error": "HTTP 404 for https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /account/
+Disallow: /login
+Disallow: /register
+Disallow: /403
+Disallow: /404
+
+Sitemap: https://shambhukumar.co.in/sitemap.xml

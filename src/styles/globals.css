@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@import "./typography.css";
+@import "./animations.css";
+
+@theme {
+  --font-sans: "Roboto", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: "DM Sans", "Roboto", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  /* Reference Brand Palette (cashobhitjain.com aligned) */
+  --color-primary-navy: #0e2a5e;
+  --color-dark-navy: #071a3e;
+  --color-deep-navy: #0a1e46;
+  --color-secondary-navy: #143b82;
+  --color-royal-navy: #1e4a9e;
+  --color-accent-blue: #1e6fa5;
+  --color-accent-orange: #f4761c;
+  --color-accent-orange-hover: #e0650e;
+  --color-accent-orange-soft: #ff944d;
+
+  /* Neutral & Surface Tokens */
+  --color-white: #ffffff;
+  --color-page-bg: #f8fbff;
+  --color-soft-blue: #f0f5fc;
+  --color-heading: #0e2a5e;
+  --color-body: #3d5080;
+  --color-muted: #5c6b8a;
+  --color-border: #cdd9f0;
+  --color-border-subtle: #e5e7eb;
+
+  /* Semantic */
+  --color-success: #1b9a3f;
+  --color-error: #dc2626;
+
+  /* Typography */
+  --heading-font-family: "DM Sans", "Roboto", system-ui, -apple-system, sans-serif;
+  --body-font-family: "Roboto", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Container */
+  --container-max-width: 1500px;
+}
+
+@layer base {
+  html,
+  body {
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+    font-family: var(--body-font-family);
+    background-color: var(--color-page-bg);
+    color: var(--color-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  p,
+  li,
+  dd,
+  dt,
+  td,
+  th,
+  label,
+  input,
+  select,
+  textarea,
+  button,
+  blockquote {
+    font-family: var(--body-font-family);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--heading-font-family);
+    color: var(--color-heading);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-orange);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--color-primary-navy);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-to-content:focus {
+  left: 0;
+}
